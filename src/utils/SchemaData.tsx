@@ -11,10 +11,14 @@ export default function SchemaData() {
           url: "https://afterprime.com",
           logo: "https://cdn.afterprime.com/images/ap-logo-blk.svg",
           sameAs: [
-            "https://www.facebook.com/afterprime.official/",
-            "https://x.com/afterprime_com",
-            "https://www.instagram.com/afterprime.official/?hl=en",
-            "https://sc.linkedin.com/company/afterprime",
+      "https://www.linkedin.com/company/afterprime",
+      "https://x.com/afterprime_com",
+      "https://www.facebook.com/afterprime.official",
+      "https://www.instagram.com/afterprime.official",
+      "https://discord.gg/afterprime",
+      "https://t.me/afterprime_official",
+      "https://www.trustpilot.com/review/afterprime.com",
+      "https://discord.com/invite/NKBcxyWzdM",
           ],
           contactPoint: [
             {

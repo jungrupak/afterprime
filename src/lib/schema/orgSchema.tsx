@@ -55,12 +55,13 @@ export default function AfterprimeOrgSchema() {
     ],
     sameAs: [
       "https://www.linkedin.com/company/afterprime",
-      "https://twitter.com/afterprime",
-      "https://www.facebook.com/afterprime",
-      "https://www.instagram.com/afterprime",
+      "https://x.com/afterprime_com",
+      "https://www.facebook.com/afterprime.official",
+      "https://www.instagram.com/afterprime.official",
       "https://discord.gg/afterprime",
-      "https://t.me/afterprime",
+      "https://t.me/afterprime_official",
       "https://www.trustpilot.com/review/afterprime.com",
+      "https://discord.com/invite/NKBcxyWzdM",
     ],
     hasOfferCatalog: {
       "@type": "OfferCatalog",
