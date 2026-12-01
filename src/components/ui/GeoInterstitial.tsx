@@ -9,7 +9,7 @@ interface GeoInterstitialProps {
   isOpen: boolean;
 }
 
-const REDIRECT_URL = "https://app.afterprime.com/live?t=pass";
+const REDIRECT_URL = "https://app.afterprime.com/signup?tnid=pass";
 const REDIRECT_DELAY_MS = 6000;
 const TICK_MS = 100;
 
